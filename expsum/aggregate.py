@@ -10,7 +10,7 @@ class MetricStat:
     std: float
 
 
-def summarize_results(results: list[RunResult]) -> dict[str, dict[str, list[MetricStat]]]:
+def summarize_results(results: list[RunResult]) -> dict[str, dict[str, MetricStat]]:
     values_by_method = {}
     for result in results:
         if result.method not in values_by_method:
