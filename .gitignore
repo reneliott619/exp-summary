@@ -8,3 +8,13 @@ data/
 outputs/
 *.pth
 *.ckpt
+# API secrets
+.env
+.env.*
+!.env.example
+# Generated outputs
+outputs/
+output.md
+
+# Accidental temporary file
+/h -u origin main

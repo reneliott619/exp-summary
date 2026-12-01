@@ -61,3 +61,5 @@ async def summarize(
         output = to_latex(summary, digits=digits)
 
     return SummarizeResponse(format=format, table=output)
+
+# D4: test Docker build cache
